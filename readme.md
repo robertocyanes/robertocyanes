@@ -1,5 +1,3 @@
-
-
 # Roberto Cèsar Yanes
 
 Sou **Analista de Qualidade de Software (QA)**, com foco em **automação de testes**, **testes de API**, **garantia da qualidade de aplicações**, **automação de fluxos de trabalho com n8n** e **integração de Inteligência Artificial Generativa em processos e soluções automatizadas**.
@@ -75,10 +73,10 @@ Iniciei minha trajetória como **Desenvolvedor Backend Java**, o que me proporci
 
 <div align="left">
 
-  <!-- Riachuelo Java (white) -->
+  <!-- Riachuelo Java (darkgreen) -->
 
   <a href="https://web.dio.me/track/riachuelo-primeiros-passos-com-java" target="_blank" style="display: inline-block; border-radius: 6px; overflow: hidden; margin: 4px; box-shadow: 0 0 5px #ffffff;">
-    <img src="https://img.shields.io/badge/Riachuelo%20Java-white?style=for-the-badge&logoColor=black&labelColor=ffffff" alt="Riachuelo Java"/>
+    <img src="https://img.shields.io/badge/Riachuelo%20Java-darkgreen?style=for-the-badge&labelColor=ffffff" alt="Riachuelo Java"/>
   </a>
 
   <!-- Bradesco Java & QA (red) -->
