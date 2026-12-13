@@ -12,33 +12,37 @@ Iniciei minha trajetória como **Desenvolvedor Backend Java**, o que me proporci
 
 ## Experiência Prática
 
-* Automação de testes
-* Testes unitários e de integração
-* Validação de APIs REST
-* Criação de cenários de teste
-* Prevenção de regressões
-* Automação de fluxos de trabalho com n8n
-* Integração de IA Generativa em automações
-* Desenvolvimento de workflows inteligentes
-* Integração entre APIs e serviços
-* Qualidade de Software
+- Automação de testes
+- Testes unitários e de integração
+- Validação de APIs REST
+- Criação de cenários de teste
+- Prevenção de regressões
+- Automação de fluxos de trabalho com n8n
+- Integração de IA Generativa em automações
+- Desenvolvimento de workflows inteligentes
+- Integração entre APIs e serviços
+- Qualidade de Software
 
 ---
 
 ## Tecnologias e Ferramentas
 
-* Java
-* Spring Boot
-* JUnit
-* Mockito
-* Cypress
-* Selenium
-* Postman
-* REST APIs
-* Docker / Docker Compose
-* AWS / Azure
-* n8n
-* IA Generativa
+- Java
+- Spring Boot
+- JUnit
+- Mockito
+- Cypress
+- Selenium
+- Postman
+- REST APIs
+- Docker / Docker Compose
+- AWS / Azure
+- n8n
+- IA Generativa
+- Linux
+- Kali Linux
+- Medusa
+- Hermes
 
 ---
 
@@ -46,26 +50,28 @@ Iniciei minha trajetória como **Desenvolvedor Backend Java**, o que me proporci
 
 ### Bootcamps realizados pela DIO em parceria com:
 
-* Riachuelo (Primeiros passos com Java)
-* Bradesco (Java & QA Developer)
-* Accenture (Desenvolvimento Java + Cloud Computing + IA)
-* Microsoft (Certification Challenge AZ 204)
-* Microsoft (Azure Cloud Native)
-* Almaviva (Back-end com Java & QA)
-* Santander (AI Java Back-end)
-* Riachuelo (Criando Produtos com IA)
-* Itaú (Java com Inteligência Artificial)
+- Riachuelo (Primeiros passos com Java)
+- Bradesco (Java & QA Developer)
+- Accenture (Desenvolvimento Java + Cloud Computing + IA)
+- Microsoft (Certification Challenge AZ 204)
+- Microsoft (Azure Cloud Native)
+- Almaviva (Back-end com Java & QA)
+- Santander (AI Java Back-end)
+- Riachuelo (Criando Produtos com IA)
+- Itaú (Java com Inteligência Artificial)
+- Santander (Cibersegurança do Zero à Prática)
 
 ---
 
 ### Com foco em:
 
-* Desenvolvimento Java
-* Testes Unitários e Automação
-* Qualidade de Software
-* Cloud Computing
-* IA Generativa
-* Automação de Processos com n8n
+- Desenvolvimento Java
+- Testes Unitários e Automação
+- Qualidade de Software
+- Cloud Computing
+- IA Generativa
+- Automação de Processos com n8n
+- Cibersegurança
 
 ---
 
@@ -127,6 +133,12 @@ Iniciei minha trajetória como **Desenvolvedor Backend Java**, o que me proporci
     <img src="https://img.shields.io/badge/Nexa%20Engenharia%20de%20Prompt%20na%20AWS%20com%20Claude-darkorange?style=for-the-badge&labelColor=ffffff" alt="Nexa Engenharia de Prompt na AWS com Claude"/>
   </a>
 
+  <!-- Santander - Cibersegurança do Zero à Prática (vinho) -->
+
+  <a href="https://hermes.dio.me/certificates/SEU_CODIGO_AQUI.pdf" target="_blank" style="display: inline-block; border-radius: 6px; overflow: hidden; margin: 4px; box-shadow: 0 0 5px #ffffff;">
+    <img src="https://img.shields.io/badge/Santander%20-%20Ciberseguran%C3%A7a%20do%20Zero%20%C3%A0%20Pr%C3%A1tica-722F37?style=for-the-badge&labelColor=722F37&color=722F37" alt="Santander - Cibersegurança do Zero à Prática"/>
+  </a>
+
 </div>
 
 ## Diferencial
@@ -139,7 +151,7 @@ Além disso, venho ampliando minha atuação com **automação de fluxos utiliza
 
 ## 🚀 Objetivo
 
-Busco oportunidades para atuar com **Qualidade de Software**, **Automação de Testes**, **Automação de Fluxos com n8n**, **Integração de IA Generativa** e **Desenvolvimento Backend Java**, contribuindo para a construção de soluções escaláveis, seguras, inteligentes e de alta qualidade.
+Busco aprofundar cada vez mais o meu conhecimento e a minha excelência profissional em atuar com **Qualidade de Software**, **Automação de Testes**, **Automação de Fluxos com n8n**, **Integração de IA Generativa** e **Desenvolvimento Backend Java**, contribuindo para a construção de soluções escaláveis, seguras, inteligentes e de alta qualidade.
 
 ---
 
