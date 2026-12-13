@@ -1,4 +1,3 @@
-
 # Roberto Cèsar Yanes
 
 Sou **Analista de Qualidade de Software (QA)**, com foco em **automação de testes**, **testes de API**, **garantia da qualidade de aplicações**, **automação de fluxos de trabalho com n8n** e **integração de Inteligência Artificial Generativa em processos e soluções automatizadas**.
@@ -110,10 +109,10 @@ Iniciei minha trajetória como **Desenvolvedor Backend Java**, o que me proporci
     <img src="https://img.shields.io/badge/Almaviva%20Java%20%26%20QA-darkblue?style=for-the-badge&labelColor=ffffff" alt="Almaviva"/>
   </a>
 
-  <!-- Santander 2026 AI Java (vinho) -->
+  <!-- Santander 2026 AI Java (darkred) -->
 
   <a href="https://assets.dio.me/InSFt9h43D2oWHn38NKrJiCf5NVl_zcaLzCd6NL6-Hg/f:webp/h:320/q:70/w:450/L2NlcnRpZmljYXRlcy9jb3Zlci9BWklSSktVSi5qcGc" target="_blank" style="display: inline-block; border-radius: 6px; overflow: hidden; margin: 4px; box-shadow: 0 0 5px #ffffff;">
-    <img src="https://img.shields.io/badge/Santander%202026%20AI%20Java-722F37?style=for-the-badge&labelColor=722F37&color=722F37" alt="Santander"/>
+    <img src="https://img.shields.io/badge/Santander%202026%20AI%20Java-darkred?style=for-the-badge&labelColor=ffffff" alt="Santander"/>
   </a>
 
   <!-- Riachuelo Criando Produtos com IA (darkgreen) -->
@@ -134,10 +133,10 @@ Iniciei minha trajetória como **Desenvolvedor Backend Java**, o que me proporci
     <img src="https://img.shields.io/badge/Nexa%20Engenharia%20de%20Prompt%20na%20AWS%20com%20Claude-darkorange?style=for-the-badge&labelColor=ffffff" alt="Nexa Engenharia de Prompt na AWS com Claude"/>
   </a>
 
-  <!-- Santander - Cibersegurança do Zero à Prática (vinho) -->
+  <!-- Santander - Cibersegurança do Zero à Prática (vinho vivo) -->
 
   <a href="https://hermes.dio.me/certificates/SEU_CODIGO_AQUI.pdf" target="_blank" style="display: inline-block; border-radius: 6px; overflow: hidden; margin: 4px; box-shadow: 0 0 5px #ffffff;">
-    <img src="https://img.shields.io/badge/Santander%20Ciberseguran%C3%A7a%20do%20Zero%20%C3%A0%20Pr%C3%A1tica-722F37?style=for-the-badge&labelColor=722F37&color=722F37" alt="Santander - Cibersegurança do Zero à Prática"/>
+    <img src="https://img.shields.io/badge/Santander%20Ciberseguran%C3%A7a%20do%20Zero%20%C3%A0%20Pr%C3%A1tica-9E1B32?style=for-the-badge&labelColor=9E1B32&color=9E1B32" alt="Santander - Cibersegurança do Zero à Prática"/>
   </a>
 
 </div>
