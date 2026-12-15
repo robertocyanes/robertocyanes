@@ -1,4 +1,3 @@
-
 # Roberto Cèsar Yanes
 
 Sou **Analista de Qualidade de Software (QA)**, com foco em **automação de testes**, **testes de API**, **garantia da qualidade de aplicações**, **automação de fluxos de trabalho com n8n** e **integração de Inteligência Artificial Generativa em processos e soluções automatizadas**.
@@ -61,6 +60,7 @@ Iniciei minha trajetória como **Desenvolvedor Backend Java**, o que me proporci
 - Riachuelo (Criando Produtos com IA)
 - Itaú (Java com Inteligência Artificial)
 - Santander (Cibersegurança do Zero à Prática)
+- AWS (Cibersegurança)
 
 ---
 
@@ -138,6 +138,12 @@ Iniciei minha trajetória como **Desenvolvedor Backend Java**, o que me proporci
 
   <a href="https://assets.dio.me/QK08jNHzv3vK_Oe2ddbkNw_o-gUy-lylyHhRVeKh9yQ/f:webp/h:320/q:70/w:450/L2NlcnRpZmljYXRlcy9jb3Zlci9MUVVVS1dVRi5qcGc" target="_blank" style="display: inline-block; border-radius: 6px; overflow: hidden; margin: 4px; box-shadow: 0 0 5px #ffffff;">
     <img src="https://img.shields.io/badge/Santander%20Ciberseguran%C3%A7a%20do%20Zero%20%C3%A0%20Pr%C3%A1tica-9E1B32?style=for-the-badge&labelColor=9E1B32&color=9E1B32" alt="Santander - Cibersegurança do Zero à Prática"/>
+  </a>
+
+  <!-- AWS Cibersegurança (laranja) -->
+
+  <a href="https://assets.dio.me/e6Xj0nD-KRPgpdJ9jkMBP_Av4_NZrca1772ojigZG5Y/f:webp/h:320/q:70/w:450/L2NlcnRpZmljYXRlcy9jb3Zlci9GSFFFT1RVQi5qcGc" target="_blank" style="display: inline-block; border-radius: 6px; overflow: hidden; margin: 4px; box-shadow: 0 0 5px #ffffff;">
+    <img src="https://img.shields.io/badge/AWS%20Ciberseguran%C3%A7a-orange?style=for-the-badge&labelColor=ffffff" alt="AWS Cibersegurança"/>
   </a>
 
 </div>
